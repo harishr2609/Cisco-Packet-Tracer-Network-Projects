@@ -33,3 +33,23 @@ between network devices.
 - small-office-lan.pkt
 - topology.png
 - screenshots/
+
+## Screenshots
+
+### Network Topology
+![Network Topology](topology.png)
+
+### Router DHCP Configuration
+![DHCP Configuration](screenshots/router-dhcp-config.png)
+
+### PC IP Configuration
+![PC IP Configuration](screenshots/pc-ip-configuration.png)
+
+### DHCP Binding and Pool
+![DHCP Binding](screenshots/dhcp-binding-and-pool.png)
+
+### Ping Connectivity
+![Ping Test](screenshots/ping-connectivity.png)
+
+### Router Interface Status
+![Interface Status](screenshots/router-interface-status.png)
