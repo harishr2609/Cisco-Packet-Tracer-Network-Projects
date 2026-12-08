@@ -25,9 +25,15 @@ using Cisco Packet Tracer.
 4. Configured DHCP.
 5. Tested connectivity using ping.
 
-## Testing
-Verified automatic IP allocation and connectivity
-between network devices.
+## Testing and Results
+
+Verified successful network communication between connected PCs.
+
+- Successfully obtained IP addresses through DHCP.
+- Verified DHCP address allocation using `show ip dhcp binding`.
+- Verified router interface status using `show ip interface brief`.
+- Tested connectivity between PCs using the ping command.
+- Confirmed successful packet transmission with 0% packet loss.
 
 ## Project Files
 - small-office-lan.pkt
