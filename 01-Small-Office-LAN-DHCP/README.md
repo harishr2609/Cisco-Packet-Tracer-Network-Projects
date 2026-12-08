@@ -35,6 +35,14 @@ Verified successful network communication between connected PCs.
 - Tested connectivity between PCs using the ping command.
 - Confirmed successful packet transmission with 0% packet loss.
 
+## Challenges Faced and Solutions
+
+**Challenge:** Understanding automatic IP address allocation through DHCP.
+
+**Solution:** Configured a DHCP pool on the router with the correct network address, default gateway and DNS server.
+
+**Verification:** Used `show ip dhcp binding` to verify dynamically assigned IP addresses.
+
 ## Project Files
 - small-office-lan.pkt
 - topology.png
